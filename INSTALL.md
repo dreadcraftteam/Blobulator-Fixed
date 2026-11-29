@@ -5,7 +5,7 @@ Here is described how to add the blobulator code to your mod using two Source en
 Clone this repository and move all files from the "Source 2013 SDK" directory into your codebase if you are using Source SDK 2013 (or from "Alien Swarm SDK" if you are using Alien Swarm). Next, follow the steps from the "codebase specific changes" section.
 
 ## Codebase specific changes
-Here are presented the changes relating to specific codebases; I will cover here the official Source SDK 2013 (TF2 branch) and my own unofficial [Alien Swarm SDK]().
+Here are presented the changes relating to specific codebases; I will cover here the official Source SDK 2013 (TF2 branch) and my own unofficial [Alien Swarm SDK](https://github.com/dreadcraftteam/Swarm-SDK).
 
 **Source SDK 2013:**
 1. After completing the steps from the "Basic actions" section, go to the `src/vpc_scripts` directory and open `projects.vgc`. At the end of this file, add this:
